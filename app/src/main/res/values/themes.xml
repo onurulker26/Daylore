@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Daylore" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/ic_launcher_background</item>
+        <item name="android:navigationBarColor">@color/ic_launcher_background</item>
+        <item name="android:windowBackground">@color/ic_launcher_background</item>
+    </style>
+
+    <style name="Theme.Daylore" parent="Base.Theme.Daylore" />
+
+    <!-- Splash Screen tema: core-splashscreen API -->
+    <style name="Theme.Daylore.Starting" parent="Theme.SplashScreen">
+        <!-- Arka plan rengi: uygulamanın koyu lacivert rengi -->
+        <item name="windowSplashScreenBackground">@color/ic_launcher_background</item>
+        <!-- Logo (ortada gösterilecek ikon) -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo</item>
+        <!-- Splash sonrasında geçilecek tema -->
+        <item name="postSplashScreenTheme">@style/Theme.Daylore</item>
+    </style>
+</resources>
